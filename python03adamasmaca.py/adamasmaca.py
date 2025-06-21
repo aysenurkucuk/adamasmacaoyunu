@@ -32,5 +32,5 @@ while hak>0:
       print("\nTebrikler kelimeyi bildin!", kelime)
       break 
 if hak==0:
-   print("Kaybettin!Doğru kelime: ", kelime)
+      print("Kaybettin!Doğru kelime: ", kelime)
    
